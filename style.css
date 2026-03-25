@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.container {
+    max-width: 420px;
+    margin: 40px auto;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+h1 {
+    font-size: 20px;
+    color: #00ffc3;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.price-list p {
+    margin: 5px 0;
+}
+
+.process {
+    margin-top: 15px;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+}
+
+.qr-section {
+    margin-top: 20px;
+}
+
+.qr-section img {
+    width: 150px;
+    height: 150px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: white;
+    padding: 5px;
+}
+
+.warning {
+    margin-top: 20px;
+    padding: 10px;
+    background: #ff4d4d;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.warning span {
+    font-size: 12px;
+}
+
+.remark {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
